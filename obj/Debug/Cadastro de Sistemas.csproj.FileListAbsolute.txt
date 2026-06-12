@@ -1,0 +1,7 @@
+C:\Users\calebe.anascimento\Documents\Cadastro de Sistemas\Cadastro de Sistemas\bin\Debug\Cadastro de Sistemas.exe.config
+C:\Users\calebe.anascimento\Documents\Cadastro de Sistemas\Cadastro de Sistemas\bin\Debug\Cadastro de Sistemas.exe
+C:\Users\calebe.anascimento\Documents\Cadastro de Sistemas\Cadastro de Sistemas\bin\Debug\Cadastro de Sistemas.pdb
+C:\Users\calebe.anascimento\Documents\Cadastro de Sistemas\Cadastro de Sistemas\obj\Debug\Cadastro de Sistemas.csproj.AssemblyReference.cache
+C:\Users\calebe.anascimento\Documents\Cadastro de Sistemas\Cadastro de Sistemas\obj\Debug\Cadastro de Sistemas.csproj.CoreCompileInputs.cache
+C:\Users\calebe.anascimento\Documents\Cadastro de Sistemas\Cadastro de Sistemas\obj\Debug\Cadastro de Sistemas.exe
+C:\Users\calebe.anascimento\Documents\Cadastro de Sistemas\Cadastro de Sistemas\obj\Debug\Cadastro de Sistemas.pdb
